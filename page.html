@@ -1,0 +1,466 @@
+<!doctype html>
+<html>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body class="font-[Lato] bg-[#F9F9F9]">
+    <nav class="bg-[#FFFFFF] fixed top-0 left-0 right-0 z-50">
+        <div class="w-full h-16 border-b border-[#EAEBEF] px-3 md:px-4 flex justify-between items-center">
+            <div class="flex items-center gap-2 md:gap-3">
+                <button id="menuToggle" class="lg:hidden text-2xl">
+                    <i class="bi bi-list"></i>
+                </button>
+                <div class="hidden sm:block">
+                    <i class="bi bi-text-paragraph text-2xl md:text-3xl"></i>
+                </div>
+                <div class="w-8 h-8 md:w-10 md:h-10">
+                    <img src="/GA_Final.png" alt="" class="w-full h-full object-contain">
+                </div>
+                <h1 class="font-bold text-lg md:text-2xl whitespace-nowrap">
+                    EVAL NextGen
+                </h1>
+            </div>
+            <div class="flex items-center gap-2 md:gap-3">
+                <div>
+                    
+                    <i class="bi bi-bell text-xl md:text-2xl"></i>
+                </div>
+                <div>
+                    <img src="/Media1.jpg" alt="" class="rounded-full w-9 h-9 md:w-11 md:h-11 object-cover">
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <div class="flex pt-16">
+        <aside id="sidebar"
+            class="fixed lg:static top-16 left-0 h-[calc(100vh-4rem)] bg-[#FFFFFF] border-r border-[#EAEBEF] z-40 transform -translate-x-full lg:translate-x-0 transition-transform duration-300">
+            <div class="w-44 h-full overflow-y-auto">
+                <div class="flex flex-col p-2">
+                    <div class="flex items-baseline p-4 hover:bg-[#F9F9F9] rounded cursor-pointer">
+                        <i class="bi bi-house-door text-2xl md:text-3xl"></i>
+                        <span class="text-lg md:text-xl font-medium ml-2">Home</span>
+                    </div>
+                    <div class="flex items-baseline p-4 hover:bg-[#F9F9F9] rounded cursor-pointer">
+                        <i class="bi bi-file-earmark-text text-2xl md:text-3xl"></i>
+                        <span class="text-lg md:text-xl font-medium ml-2">Requests</span>
+                    </div>
+                    <div class="flex items-baseline p-4 hover:bg-[#F9F9F9] rounded cursor-pointer">
+                        <i class="bi bi-hammer text-2xl md:text-3xl"></i>
+                        <span class="text-lg md:text-xl font-medium ml-2">Auctions</span>
+                    </div>
+                    <div class="flex items-baseline p-4 hover:bg-[#F9F9F9] rounded cursor-pointer">
+                        <i class="bi bi-graph-up text-2xl md:text-3xl"></i>
+                        <span class="text-lg md:text-xl font-medium ml-2">Analytics</span>
+                    </div>
+                    <div class="flex items-baseline p-4 hover:bg-[#F9F9F9] rounded cursor-pointer">
+                        <i class="bi bi-file-bar-graph text-2xl md:text-3xl"></i>
+                        <span class="text-lg md:text-xl font-medium ml-2">Reports</span>
+                    </div>
+                    <div class="flex items-baseline p-4 hover:bg-[#F9F9F9] rounded cursor-pointer">
+                        <i class="bi bi-gear text-2xl md:text-3xl"></i>
+                        <span class="text-lg md:text-xl font-medium ml-2">Settings</span>
+                    </div>
+                </div>
+            </div>
+        </aside>
+
+        <div id="overlay" class="fixed inset-0 bg-black bg-opacity-50 z-30 hidden lg:hidden"></div>
+
+        
+        <main class="flex-1 w-full lg:w-auto overflow-x-hidden">
+            <div class="px-4 md:px-6 py-3">
+            
+                <div class="mb-4">
+                    <div class="text-xs md:text-sm mb-1">
+                        <span class="font-medium text-[#676867]">Dashboard > </span>
+                        <span class="font-medium">Home</span>
+                    </div>
+                    <div class="text-sm md:text-base">
+                        <span>Wednesday, </span>
+                        <span class="font-bold text-[#293e5c]">17th </span>
+                        <span>December</span>
+                    </div>
+                    <div class="text-xl md:text-2xl mt-1">
+                        <span class="font-medium">Good Morning, </span>
+                        <span class="font-bold text-[#293e5c]">Yash!</span>
+                    </div>
+                </div>
+
+                <!-- Stats Cards -->
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 mb-5">
+                    <div class="bg-[#ffffff] border border-[#EAEBEF] rounded-md p-4 flex items-center">
+                        <div
+                            class="w-12 h-12 bg-[#f9f9f9] rounded-full border border-[#EAEBEF] flex items-center justify-center flex-shrink-0">
+                            <i class="bi bi-hammer text-[#293e5c] text-2xl md:text-3xl"></i>
+                        </div>
+                        <div class="ml-3">
+                            <div class="text-lg md:text-xl font-bold text-[#676867]">Active</div>
+                            <div class="font-bold text-[#293e5c] text-base md:text-lg">04</div>
+                        </div>
+                    </div>
+
+                    <div class="bg-[#ffffff] border border-[#EAEBEF] rounded-md p-4 flex items-center">
+                        <div
+                            class="w-12 h-12 bg-[#f9f9f9] rounded-full border border-[#EAEBEF] flex items-center justify-center flex-shrink-0">
+                            <i class="bi bi-check-circle text-[#293e5c] text-2xl md:text-3xl"></i>
+                        </div>
+                        <div class="ml-3">
+                            <div class="text-lg md:text-xl font-bold text-[#676867]">Completed</div>
+                            <div class="font-bold text-[#293e5c] text-base md:text-lg">18</div>
+                        </div>
+                    </div>
+
+                    <div
+                        class="bg-[#ffffff] border border-[#EAEBEF] rounded-md p-4 flex items-center sm:col-span-2 lg:col-span-1">
+                        <div
+                            class="w-12 h-12 bg-[#f9f9f9] rounded-full border border-[#EAEBEF] flex items-center justify-center flex-shrink-0">
+                            <i class="bi bi-stopwatch text-[#293e5c] text-2xl md:text-3xl"></i>
+                        </div>
+                        <div class="ml-3">
+                            <div class="text-lg md:text-xl font-bold text-[#676867]">Upcoming</div>
+                            <div class="font-bold text-[#293e5c] text-base md:text-lg">07</div>
+                        </div>
+                    </div>
+                </div>
+
+
+
+                <div class="grid grid-cols-1 xl:grid-cols-[1fr_auto] gap-5">
+                    <div class="border border-[#EAEBEF] bg-[#ffffff] rounded-md overflow-hidden">
+                        <div class="p-4">
+                            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-4">
+                                <div class="flex items-center">
+                                    <i class="bi bi-calendar-week text-[#293e5c] text-2xl md:text-3xl"></i>
+                                    <span class="text-lg md:text-xl font-bold text-[#293e5c] ml-2">Scheduled
+                                        Auctions</span>
+                                </div>
+                                <div class="flex items-center gap-3">
+                                    <div
+                                        class="h-10 px-3 border border-[#EAEBEF] rounded-lg flex items-center justify-center cursor-pointer">
+                                        <span class="text-sm">Status</span>
+                                        <i class="bi bi-caret-down-fill ml-1 text-xs"></i>
+                                    </div>
+                                    <div
+                                        class="h-10 px-3 border border-[#EAEBEF] rounded-lg flex items-center justify-center cursor-pointer">
+                                        <span class="text-sm">Today</span>
+                                        <i class="bi bi-caret-down-fill ml-1 text-xs"></i>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Auction Cards -->
+                            <div class="space-y-4">
+                                <!-- Card 1 -->
+                                <div
+                                    class="bg-[#f9f9f9] rounded-lg border border-[#EAEBEF] p-3 hover:shadow-md transition-shadow cursor-pointer">
+                                    <div class="flex justify-between items-start gap-2">
+                                        <div class="flex-1 min-w-0">
+                                            <div class="flex items-center mb-2">
+                                                <i
+                                                    class="bi bi-clipboard-data text-[#293e5c] text-xl md:text-2xl flex-shrink-0"></i>
+                                                <span
+                                                    class="text-base md:text-lg font-bold text-[#293e5c] ml-1 truncate">Harmony
+                                                    Hammer Auctioneers</span>
+                                            </div>
+                                            <div class="flex flex-wrap gap-2">
+                                                <div
+                                                    class="px-3 py-1 border border-[#EAEBEF] bg-[#ffffff] rounded-full flex items-center">
+                                                    <i class="bi bi-clock-history text-green-400 text-xs"></i>
+                                                    <span class="ml-1 text-xs font-bold whitespace-nowrap">Timed</span>
+                                                </div>
+                                                <div
+                                                    class="px-3 py-1 border border-[#EAEBEF] bg-[#ffffff] rounded-full flex items-center">
+                                                    <i class="bi bi-play-circle text-[#293e5c] text-xs"></i>
+                                                    <span class="ml-1 text-xs font-bold whitespace-nowrap">In
+                                                        Review</span>
+                                                </div>
+                                                <div
+                                                    class="px-3 py-1 border border-[#EAEBEF] bg-[#ffffff] rounded-full flex items-center">
+                                                    <i class="bi bi-calendar-week text-[#676867] text-xs"></i>
+                                                    <span class="ml-1 text-xs font-bold whitespace-nowrap">18th Dec
+                                                        2025, 12:00 AM</span>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <i
+                                            class="bi bi-chevron-right text-xl md:text-2xl text-[#676867] flex-shrink-0"></i>
+                                    </div>
+                                </div>
+
+                                <!-- Card 2 -->
+                                <div
+                                    class="bg-[#f9f9f9] rounded-lg border border-[#EAEBEF] p-3 hover:shadow-md transition-shadow cursor-pointer">
+                                    <div class="flex justify-between items-start gap-2">
+                                        <div class="flex-1 min-w-0">
+                                            <div class="flex items-center mb-2">
+                                                <i
+                                                    class="bi bi-clipboard-data text-[#293e5c] text-xl md:text-2xl flex-shrink-0"></i>
+                                                <span
+                                                    class="text-base md:text-lg font-bold text-[#293e5c] ml-1 truncate">Harmony
+                                                    Hammer Auctioneers</span>
+                                            </div>
+                                            <div class="flex flex-wrap gap-2">
+                                                <div
+                                                    class="px-3 py-1 border border-[#EAEBEF] bg-[#ffffff] rounded-full flex items-center">
+                                                    <i class="bi bi-soundwave text-red-400 text-xs"></i>
+                                                    <span class="ml-1 text-xs font-bold whitespace-nowrap">Live</span>
+                                                </div>
+                                                <div
+                                                    class="px-3 py-1 border border-[#EAEBEF] bg-[#ffffff] rounded-full flex items-center">
+                                                    <i class="bi bi-check2-circle text-[#293e5c] text-xs"></i>
+                                                    <span
+                                                        class="ml-1 text-xs font-bold whitespace-nowrap">Completed</span>
+                                                </div>
+                                                <div
+                                                    class="px-3 py-1 border border-[#EAEBEF] bg-[#ffffff] rounded-full flex items-center">
+                                                    <i class="bi bi-calendar-week text-[#676867] text-xs"></i>
+                                                    <span class="ml-1 text-xs font-bold whitespace-nowrap">18th Dec
+                                                        2025, 12:00 AM</span>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <i
+                                            class="bi bi-chevron-right text-xl md:text-2xl text-[#676867] flex-shrink-0"></i>
+                                    </div>
+                                </div>
+
+                                <!-- Card 3 -->
+                                <div
+                                    class="bg-[#f9f9f9] rounded-lg border border-[#EAEBEF] p-3 hover:shadow-md transition-shadow cursor-pointer">
+                                    <div class="flex justify-between items-start gap-2">
+                                        <div class="flex-1 min-w-0">
+                                            <div class="flex items-center mb-2">
+                                                <i
+                                                    class="bi bi-clipboard-data text-[#293e5c] text-xl md:text-2xl flex-shrink-0"></i>
+                                                <span
+                                                    class="text-base md:text-lg font-bold text-[#293e5c] ml-1 truncate">Harmony
+                                                    Hammer Auctioneers</span>
+                                            </div>
+                                            <div class="flex flex-wrap gap-2">
+                                                <div
+                                                    class="px-3 py-1 border border-[#EAEBEF] bg-[#ffffff] rounded-full flex items-center">
+                                                    <i class="bi bi-soundwave text-red-400 text-xs"></i>
+                                                    <span class="ml-1 text-xs font-bold whitespace-nowrap">Live</span>
+                                                </div>
+                                                <div
+                                                    class="px-3 py-1 border border-[#EAEBEF] bg-[#ffffff] rounded-full flex items-center">
+                                                    <i class="bi bi-pin-angle text-[#293e5c] text-xs"></i>
+                                                    <span class="ml-1 text-xs font-bold whitespace-nowrap">Active</span>
+                                                </div>
+                                                <div
+                                                    class="px-3 py-1 border border-[#EAEBEF] bg-[#ffffff] rounded-full flex items-center">
+                                                    <i class="bi bi-calendar-week text-[#676867] text-xs"></i>
+                                                    <span class="ml-1 text-xs font-bold whitespace-nowrap">18th Dec
+                                                        2025, 12:00 AM</span>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <i
+                                            class="bi bi-chevron-right text-xl md:text-2xl text-[#676867] flex-shrink-0"></i>
+                                    </div>
+                                </div>
+
+                                <!-- Card 4 -->
+                                <div
+                                    class="bg-[#f9f9f9] rounded-lg border border-[#EAEBEF] p-3 hover:shadow-md transition-shadow cursor-pointer">
+                                    <div class="flex justify-between items-start gap-2">
+                                        <div class="flex-1 min-w-0">
+                                            <div class="flex items-center mb-2">
+                                                <i
+                                                    class="bi bi-clipboard-data text-[#293e5c] text-xl md:text-2xl flex-shrink-0"></i>
+                                                <span
+                                                    class="text-base md:text-lg font-bold text-[#293e5c] ml-1 truncate">Harmony
+                                                    Hammer Auctioneers</span>
+                                            </div>
+                                            <div class="flex flex-wrap gap-2">
+                                                <div
+                                                    class="px-3 py-1 border border-[#EAEBEF] bg-[#ffffff] rounded-full flex items-center">
+                                                    <i class="bi bi-soundwave text-red-400 text-xs"></i>
+                                                    <span class="ml-1 text-xs font-bold whitespace-nowrap">Live</span>
+                                                </div>
+                                                <div
+                                                    class="px-3 py-1 border border-[#EAEBEF] bg-[#ffffff] rounded-full flex items-center">
+                                                    <i class="bi bi-pin-angle text-[#293e5c] text-xs"></i>
+                                                    <span class="ml-1 text-xs font-bold whitespace-nowrap">Active</span>
+                                                </div>
+                                                <div
+                                                    class="px-3 py-1 border border-[#EAEBEF] bg-[#ffffff] rounded-full flex items-center">
+                                                    <i class="bi bi-calendar-week text-[#676867] text-xs"></i>
+                                                    <span class="ml-1 text-xs font-bold whitespace-nowrap">18th Dec
+                                                        2025, 12:00 AM</span>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <i
+                                            class="bi bi-chevron-right text-xl md:text-2xl text-[#676867] flex-shrink-0"></i>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Recent Activity -->
+                    <div class="border border-[#EAEBEF] bg-[#ffffff] rounded-md xl:w-[400px]">
+                        <div class="p-4 md:p-5">
+                            <div class="flex items-center mb-4">
+                                <div class="loading">
+                                <svg width="28px" height="20px" viewBox="0 0 64 48">
+                                    <polyline points="0.157 23.954, 14 23.954, 21.843 48, 43 0, 50 24, 64 24" id="back">
+                                    </polyline>
+                                    <polyline points="0.157 23.954, 14 23.954, 21.843 48, 43 0, 50 24, 64 24"
+                                        id="front"></polyline>
+                                </svg>
+                            </div>
+
+                            <style>
+                                .loading svg polyline {
+                                    fill: none;
+                                    stroke-width: 3;
+                                    stroke-linecap: round;
+                                    stroke-linejoin: round;
+                                }
+
+                                .loading svg polyline#back {
+                                    fill: none;
+                                    stroke: #eaebef;
+                                }
+
+                                .loading svg polyline#front {
+                                    fill: none;
+                                    stroke: #1f324d;
+                                    stroke-dasharray: 48, 144;
+                                    stroke-dashoffset: 192;
+                                    animation: dash_682 1.4s linear infinite;
+                                }
+
+                                @keyframes dash_682 {
+                                    72.5% {
+                                        opacity: 0;
+                                    }
+
+                                    to {
+                                        stroke-dashoffset: 0;
+                                    }
+                                }
+                            </style>
+                                <span class="ml-2 text-lg md:text-xl font-bold text-[#293e5c]">Recent Activity</span>
+                            </div>
+
+                            <div class="space-y-3">
+                                <!-- Activity Items -->
+                                <div class="flex gap-3">
+                                    <div
+                                        class="w-11 h-11 border border-[#EAEBEF] bg-[#f9f9f9] rounded-full flex items-center justify-center flex-shrink-0">
+                                        <i class="bi bi-clock-history text-xl md:text-2xl text-[#293e5c]"></i>
+                                    </div>
+                                    <div class="flex-1 min-w-0">
+                                        <span class="text-sm text-[#676867] block">12m ago</span>
+                                        <span class="text-sm block">You have uploaded documentation.pdf to the Harmony
+                                            Hammer Auctioneers</span>
+                                    </div>
+                                </div>
+
+                                <div class="flex gap-3">
+                                    <div
+                                        class="w-11 h-11 border border-[#EAEBEF] bg-[#f9f9f9] rounded-full flex items-center justify-center flex-shrink-0">
+                                        <i class="bi bi-clock-history text-xl md:text-2xl text-[#293e5c]"></i>
+                                    </div>
+                                    <div class="flex-1 min-w-0">
+                                        <span class="text-sm text-[#676867] block">12m ago</span>
+                                        <span class="text-sm block">You have uploaded documentation.pdf to the Harmony
+                                            Hammer Auctioneers</span>
+                                    </div>
+                                </div>
+
+                                <div class="flex gap-3">
+                                    <div
+                                        class="w-11 h-11 border border-[#EAEBEF] bg-[#f9f9f9] rounded-full flex items-center justify-center flex-shrink-0">
+                                        <i class="bi bi-clock-history text-xl md:text-2xl text-[#293e5c]"></i>
+                                    </div>
+                                    <div class="flex-1 min-w-0">
+                                        <span class="text-sm text-[#676867] block">12m ago</span>
+                                        <span class="text-sm block">You have uploaded documentation.pdf to the Harmony
+                                            Hammer Auctioneers</span>
+                                    </div>
+                                </div>
+
+                                <div class="flex gap-3">
+                                    <div
+                                        class="w-11 h-11 border border-[#EAEBEF] bg-[#f9f9f9] rounded-full flex items-center justify-center flex-shrink-0">
+                                        <i class="bi bi-clock-history text-xl md:text-2xl text-[#293e5c]"></i>
+                                    </div>
+                                    <div class="flex-1 min-w-0">
+                                        <span class="text-sm text-[#676867] block">12m ago</span>
+                                        <span class="text-sm block">You have uploaded documentation.pdf to the Harmony
+                                            Hammer Auctioneers</span>
+                                    </div>
+                                </div>
+
+                                <div class="flex gap-3">
+                                    <div
+                                        class="w-11 h-11 border border-[#EAEBEF] bg-[#f9f9f9] rounded-full flex items-center justify-center flex-shrink-0">
+                                        <i class="bi bi-clock-history text-xl md:text-2xl text-[#293e5c]"></i>
+                                    </div>
+                                    <div class="flex-1 min-w-0">
+                                        <span class="text-sm text-[#676867] block">12m ago</span>
+                                        <span class="text-sm block">You have uploaded documentation.pdf to the Harmony
+                                            Hammer Auctioneers</span>
+                                    </div>
+                                </div>
+
+                                <div class="flex gap-3">
+                                    <div
+                                        class="w-11 h-11 border border-[#EAEBEF] bg-[#f9f9f9] rounded-full flex items-center justify-center flex-shrink-0">
+                                        <i class="bi bi-clock-history text-xl md:text-2xl text-[#293e5c]"></i>
+                                    </div>
+                                    <div class="flex-1 min-w-0">
+                                        <span class="text-sm text-[#676867] block">12m ago</span>
+                                        <span class="text-sm block">You have uploaded documentation.pdf to the Harmony
+                                            Hammer Auctioneers</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script>
+        const menuToggle = document.getElementById('menuToggle');
+        const sidebar = document.getElementById('sidebar');
+        const overlay = document.getElementById('overlay');
+
+        menuToggle.addEventListener('click', () => {
+            sidebar.classList.toggle('-translate-x-full');
+            overlay.classList.toggle('hidden');
+        });
+
+        overlay.addEventListener('click', () => {
+            sidebar.classList.add('-translate-x-full');
+            overlay.classList.add('hidden');
+        });
+
+        const menuItems = sidebar.querySelectorAll('.flex.items-baseline');
+        menuItems.forEach(item => {
+            item.addEventListener('click', () => {
+                if (window.innerWidth < 1024) {
+                    sidebar.classList.add('-translate-x-full');
+                    overlay.classList.add('hidden');
+                }
+            });
+        });
+    </script>
+</body>
+
+</html>
